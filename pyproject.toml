@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "legal-document-analyzer"
+version = "1.0.0"
+description = "Clause classification, risk scoring, obligation/entity extraction, validation, reporting, persistence, search and diff for legal documents (stdlib only)."
+authors = [{ name = "Ammar" }]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+legal-analyzer = "legal_document_analyzer.cli:main"
+
+[tool.setuptools]
+packages = ["legal_document_analyzer"]

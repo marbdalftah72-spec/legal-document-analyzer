@@ -1,0 +1,41 @@
+CONSULTING SERVICES AGREEMENT
+
+This Agreement is made on March 1, 2026 between Northwind Traders LLC
+(the "Client") and Blue Peak Consulting Inc. (the "Provider").
+Contact: contracts@northwind.example and https://northwind.example/legal
+
+1. Services and Obligations
+The Provider shall provide data analysis services. The Client must provide
+access to relevant records within 10 days of the effective date.
+
+2. Payment
+The Client shall pay a fee of $12,500 per month. Each invoice is due within
+30 days. Late amounts bear interest at 1.5% per month.
+
+3. Confidentiality
+Each party shall keep confidential information private and shall not disclose
+it to third parties for 3 years after disclosure.
+
+4. Term and Termination
+The initial term is 12 months from March 1, 2026. This Agreement automatically
+renews unless either party gives 60 days written notice. Either party may
+terminate for convenience with 90 days notice.
+
+5. Liability
+In no event shall either party be liable for consequential damages. Total
+liability shall not exceed $100,000, except that liability for wilful
+misconduct shall be unlimited liability under this clause.
+
+6. Indemnity
+The Provider shall indemnify and hold harmless the Client from claims arising
+from the Provider's negligence.
+
+7. Intellectual Property
+All intellectual property in deliverables shall be assigned to the Client.
+The Provider retains copyright in pre-existing tools, licensed to the Client.
+
+8. Governing Law
+This Agreement is governed by the laws of the State of New York. Any dispute
+shall be resolved by binding arbitration in New York.
+
+Signed by the parties on March 1, 2026.
