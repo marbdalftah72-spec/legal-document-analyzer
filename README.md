@@ -118,3 +118,23 @@ MIT — see [LICENSE](LICENSE).
 ![Legal Document Analyzer repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=legal-document-analyzer&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+---
+
+## Project Logo & Technology
+
+<p align="center"><img src="assets/logo.svg" alt="Legal Document Analyzer logo" width="180"/></p>
+
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Ammar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
+![Portfolio](https://img.shields.io/badge/Portfolio-Projects-2c5364?style=for-the-badge&logo=githubpages&logoColor=white)
+
+| Area | Logo | What it covers |
+|---|---|---|
+| ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | Python | Standard-library-only analysis engine |
+| ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) | GitHub | Source, issues and version history |
+| ![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white) | LinkedIn | Author profile: https://www.linkedin.com/in/ammar-abdelfattah-ai/ |
+| ![Portfolio](https://img.shields.io/badge/-Portfolio-2c5364?style=flat-square&logo=githubpages&logoColor=white) | Portfolio | https://marbdalftah72-spec.github.io/portfolio/ |
+
+See [docs/EXAMPLE_WORKFLOW.md](docs/EXAMPLE_WORKFLOW.md) for an end-to-end review workflow.
