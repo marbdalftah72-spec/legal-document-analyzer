@@ -1,0 +1,39 @@
+# Categorized GitHub release notes.
+# GitHub groups merged pull requests by label when release notes are
+# generated (Releases -> Draft a new release -> Generate release notes).
+# Pair this with CHANGELOG.md: the changelog is the human-readable,
+# in-repository history; the GitHub Release is the tagged snapshot.
+# Versioning: Semantic Versioning (MAJOR.MINOR.PATCH).
+#   feat: -> MINOR, fix: -> PATCH, feat!: / BREAKING CHANGE: -> MAJOR
+changelog:
+  exclude:
+    labels:
+      - skip-changelog
+      - ignore-for-release
+    authors:
+      - dependabot[bot]
+  categories:
+    - title: Breaking changes
+      labels:
+        - breaking-change
+        - Semver-Major
+    - title: New features
+      labels:
+        - enhancement
+        - feature
+        - Semver-Minor
+    - title: Bug fixes
+      labels:
+        - bug
+        - fix
+        - Semver-Patch
+    - title: Documentation
+      labels:
+        - documentation
+        - docs
+    - title: Dependencies
+      labels:
+        - dependencies
+    - title: Other changes
+      labels:
+        - "*"
