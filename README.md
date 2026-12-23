@@ -37,7 +37,7 @@ reporting, JSON persistence, full-text clause search, and version diffing.
 ## Quick start
 
 ```bash
-cd project35-legal-document-analyzer
+cd legal-document-analyzer
 
 # Analyze a built-in template
 python3 -m legal_document_analyzer analyze --template services --format markdown
